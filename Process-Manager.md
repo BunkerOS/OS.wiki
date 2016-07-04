@@ -16,3 +16,12 @@ La classe ProcessManager possède un attribut "executions_data" accessible grâc
 **exc_times**: Liste contenant les dix derniers temps de mise à jour du processus, en millisecondes.
 
 **draw_times**: Liste contenant les dix derniers temps d'affichage du processus, en millisecondes.
+
+# III. Gestion des processus
+## A. Accès aux processus
+Les processus sont enregistrés dans une liste se nommant "_windows" accessible via la fonction "ProcessManager.windows()". Pour obtenir les processus dans l'ordre de création il faut faire appel à la fonction "ProcessManager.windows_ordered_by_date()", qui renvoi l'attribut "_adding_order" contenant les processus rangés par ordre de création. 
+
+## B. Ajout de processus
+On peut ajouter des processus grâce aux fonctions "ProcessManager.add_windows" et "ProcessManager.add_windows_and_init()".
+
+**ProcessManager.add_windows(*news)**: Fonction qui prend en argument une liste de fenêtres et qui va les ajouter à "ProcessManager._windows" et "ProcessManager._adding_order" **sans** les initialisers. Ce qui veut dire qu'elles ne possederont pas les attributs "exc_times" et "draw_times" puisqu'elles n'auront pas été ajoutées au dictionnaire "_execution_data".
