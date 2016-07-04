@@ -11,7 +11,7 @@ Chaque processus possède un état variable qui peut actuellement posséder 5 va
 **WStates.NOT_RESPONDING**: Correspond à l'entier 2, cette valeur indique que le processus renvoie une erreur ou qu'il est rentré dans une boucle infinie.
 
 # II.Données d'executions
-La classe ProcessManager possède un attribut "executions_data" accessible grâce à la fonction "ProcessManager.executions_data()". C'est un dictionnaire qui possède en mémoire chaque informations des processus lancés. Ce dictionnaire possède plusieurs informations:
+La classe ProcessManager possède un attribut "executions_datas" accessible grâce à la fonction "ProcessManager.executions_datas()". C'est un dictionnaire qui possède en mémoire chaque informations des processus lancés. Ce dictionnaire possède plusieurs informations:
 
 **exc_times**: Liste contenant les dix derniers temps de mise à jour du processus, en millisecondes.
 
