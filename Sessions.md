@@ -5,7 +5,9 @@ La plupart des OS possèdent un système de session, ce qui permet à chaque uti
 Le fichier "/system/datas/sessions.bad", contient la valeur des caractéristiques de sessions.
 
 **name**: Nom d'utilisateur, affiché sur l'écran de connection.
+
 **avatar**: Image de profil de l'utilisateur, contenue dans "/system/resx/connect". 
+
 **password**: Mot de passe de la session, crypté en BAD 4096 (cryptage présent dans "/system/bad_4096.py").
 
 #
