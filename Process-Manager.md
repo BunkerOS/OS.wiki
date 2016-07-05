@@ -27,3 +27,6 @@ On peut ajouter des processus grâce aux fonctions "ProcessManager.add_windows" 
 **ProcessManager.add_windows(*news)**: Fonction qui prend en argument une liste de fenêtres et qui va les ajouter à "ProcessManager._windows" et "ProcessManager._adding_order" **sans** les initialisers. Ce qui veut dire qu'elles ne possederont pas les attributs "exc_times" et "draw_times" puisqu'elles n'auront pas été ajoutées au dictionnaire "_execution_data".
 
 **ProcessManager.add_windows_and_init(window, *args)**: Fonction qui prend en argument une fenêtre et ses arguments d'initialisation. **ATTENTION**: Ces arguments **ne sont pas** les données d'executions, il s'agit d'arguments propres au processus.
+
+## C. Arrêt de processus
+On peut arrêter des processus grâce à la fonction "ProcessManager.remove_process()", cette fonction prend en argument l'ID du processus. Attention, cette fonction ne fait que passer l'état du processus en WStates.UNACTIVE, elle ne le supprime pas.
